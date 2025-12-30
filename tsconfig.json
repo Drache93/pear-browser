@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    // Environment setup & latest features
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "target": "ES2022",
+    "module": "ESNext",
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "typeRoots": [
+      "./node_modules/@types",
+      "./node_modules/holepunch-types/@types"
+    ]
+  },
+  "include": ["src/**/*.{ts,tsx}"],
+  "exclude": ["node_modules", "build", "dist"]
+}

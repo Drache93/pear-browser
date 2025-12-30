@@ -1,88 +1,89 @@
 @import "tailwindcss";
 
 pear-ctrl[data-platform="darwin"] {
-  margin-top: 12px;
-  margin-left: 10px;
+    margin-top: 12px;
+    margin-left: 10px;
 }
 
 #titlebar {
-  -webkit-app-region: drag;
+    -webkit-app-region: drag;
 }
 
 [x-cloak] {
-  display: none !important;
+    display: none !important;
 }
 
 /* Custom scrollbar styling to match pear branding */
 ::-webkit-scrollbar {
-  width: 16px;
-  height: 16px;
+    width: 16px;
+    height: 16px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-muted);
-  border-radius: 12px;
+    background: var(--color-muted);
+    border-radius: 12px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-tertiary);
-  border-radius: 12px;
-  border: 2px solid var(--color-muted);
+    background: var(--color-tertiary);
+    border-radius: 12px;
+    border: 2px solid var(--color-muted);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-accent);
+    background: var(--color-accent);
 }
 
 ::-webkit-scrollbar-corner {
-  background: var(--color-muted);
+    background: var(--color-muted);
 }
 
 /* Firefox scrollbar styling */
 * {
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-tertiary) var(--color-muted);
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-tertiary) var(--color-muted);
 }
 
 @theme {
-  /* brand */
-  --color-primary: #4caf50; /* Pear Green (mid) */
-  --color-primary-foreground: #ffffff;
+    /* brand */
+    --color-primary: #4caf50; /* Pear Green (mid) */
+    --color-primary-foreground: #ffffff;
 
-  --color-secondary: #8bc34a; /* Pear Green (light) */
-  --color-secondary-foreground: #0f1f0f;
+    --color-secondary: #8bc34a; /* Pear Green (light) */
+    --color-secondary-foreground: #0f1f0f;
 
-  --color-accent: #2e7d32; /* Pear Green (dark) */
-  --color-accent-foreground: #ffffff;
+    --color-accent: #2e7d32; /* Pear Green (dark) */
+    --color-accent-foreground: #ffffff;
 
-  --color-tertiary: #42a5f5; /* Warm brown */
-  --color-tertiary-foreground: #ffffff;
+    --color-tertiary: #42a5f5; /* Warm brown */
+    --color-tertiary-foreground: #ffffff;
 
-  /* ui */
-  --color-background: #f6f4ee; /* soft beige paper */
-  --color-foreground: #212121; /* main text */
+    /* ui */
+    --color-background: #f6f4ee; /* soft beige paper */
+    --color-foreground: #212121; /* main text */
 
-  --color-card: #ffffff;
-  --color-card-foreground: #212121;
+    --color-card: #ffffff;
+    --color-card-foreground: #212121;
 
-  --color-popover: #ffffff;
-  --color-popover-foreground: #212121;
+    --color-popover: #ffffff;
+    --color-popover-foreground: #212121;
 
-  --color-muted: #eaf3e4; /* very light green tint */
-  --color-muted-foreground: #4a4a4a;
+    --color-muted: #eaf3e4; /* very light green tint */
+    --color-muted-foreground: #4a4a4a;
 
-  --color-border: #e0e0e0;
-  --color-input: #e0e0e0;
-  --color-ring: #8bc34a;
+    --color-border: #e0e0e0;
+    --color-input: #e0e0e0;
+    --color-ring: #8bc34a;
 
-  /* feedback */
-  --color-destructive: #d32f2f;
-  --color-destructive-foreground: #ffffff;
+    /* feedback */
+    --color-destructive: #d32f2f;
+    --color-destructive-foreground: #ffffff;
 
-  --shadow-standard: 0 1px 3px rgba(0, 0, 0, 0.06),
-    0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-standard:
+        0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
 
-  /* modal specific */
-  --shadow-modal: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
-    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    /* modal specific */
+    --shadow-modal:
+        0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
 }

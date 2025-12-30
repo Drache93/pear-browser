@@ -1,6 +1,6 @@
 {
   "name": "pear-browser",
-  "main": "index.html",
+  "main": "dist/index.html",
   "pear": {
     "name": "pear-browser",
     "type": "desktop",
@@ -15,21 +15,29 @@
   "scripts": {
     "dev": "pear run -d .",
     "test": "brittle test/*.js",
-    "build:tailwind": "npx @tailwindcss/cli -i ./input.css -o ./output.css"
+    "build": "bun run build:src && bun run build:tailwind",
+    "build:src": "bun build index.html --packages=external --outdir=./dist",
+    "build:tailwind": "bunx tailwindcss -i ./input.css -o ./output.css"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.12",
+    "@types/brittle": "^3.5.0",
     "brittle": "^3.0.0",
+    "holepunch-types": "github:Drache93/holepunch-types#main",
     "pear-interface": "^1.0.0",
-    "tailwindcss": "^4.1.12"
+    "tailwindcss": "^4.1.12",
+    "@types/bun": "latest"
   },
   "dependencies": {
     "alpinejs": "^3.14.9",
     "blind-peering": "^1.10.1",
+    "bun-plugin-tailwind": "^0.0.15",
     "corestore": "^7.4.5",
     "htmx.org": "^2.0.6",
     "pear-request": "^0.2.2",
+    "preact": "^10.27.1",
     "protomux-wakeup": "^2.6.1",
-    "schema-sheets": "^3.0.0"
+    "schema-sheets": "^3.0.0",
+    "test-tmp": "^1.4.0"
   }
 }
